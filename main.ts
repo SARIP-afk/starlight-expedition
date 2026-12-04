@@ -1,3 +1,12 @@
+// Starlight Expedition — entry for the Make.fun bounty best-space-exploration-game-20261204-1200.
+// A space exploration game: pilot a survey ship across a star system, land the rover on planets
+// and survey sites, harvest resources, and log every discovery. What this program does is simple:
+// it copies the playable game/ folder and the screenshots/ folder from beside this file into
+// /output (or MAKEFUN_OUTPUT_DIR when set), then writes /output/dossier.json through the vendored
+// buildDossier helper so the judge can read the game, its cover screenshots, and the outline of
+// the source. The game itself is plain static files under game/ — desktop Chrome, keyboard and
+// mouse, no network requests, no library — and the screenshots in screenshots/ are real renders
+// taken from that same code.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
